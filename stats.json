@@ -1,0 +1,32 @@
+{
+ "repo": "17000-data-ssb-no-apis-for-agents-by-agentpopulation",
+ "title": "data.ssb.no API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 17395,
+ "unique_urls": 17395,
+ "services": 1,
+ "formats": {
+  "json": 17395
+ },
+ "categories": {
+  "Statistics & Economy": 17395
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-25"
+ },
+ "selection_rule": "rows of one service, `data.ssb.no` (https://data.ssb.no); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/data_ssb_no_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 17395
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
